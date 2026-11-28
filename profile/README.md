@@ -6,7 +6,7 @@
 
 Software and websites, built in Germany and hosted in Europe.
 
-[Website](https://levo-studio.com) · [Book a call](https://levo-studio.com) · [hello@levo-studio.com](mailto:hello@levo-studio.com)
+[Website](https://levo-studio.com) · [Book a call](https://calendar.proton.me/bookings#L_vlpOUaKI7Bbz4GzEjzGQbTNiTrE90P9HMD7TtOO8U=) · [hello@levo-studio.com](mailto:hello@levo-studio.com)
 
 </div>
 
